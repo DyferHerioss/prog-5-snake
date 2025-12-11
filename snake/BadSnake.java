@@ -157,7 +157,7 @@ public class BadSnake {
             System.out.println(sb.toString());
             System.out.println("Score: " + sc);
 
-            Thread.sleep(120);
+            Thread.sleep(12000);
         }
     }
 }
